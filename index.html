@@ -1,37 +1,162 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My Website</title>
-  <!-- Link to an external CSS file (optional) -->
-  <link rel="stylesheet" href="styles.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BTL Marketplace | Reference Index</title>
+<meta name="description" content="Reference index for BTL Marketplace sample HTML pages hosted under xyz.com/samplehtml/">
+<style>
+:root{--navy:#142b49;--blue:#2866a0;--gold:#e4a83a;--bg:#f4f6f9;--ink:#172536;--muted:#687789;--line:#e2e8ef;--white:#fff;--green:#18845b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 Inter,Segoe UI,Arial,sans-serif}
+header{background:linear-gradient(115deg,#102541,#1d4770);color:#fff;padding:30px max(22px,calc((100% - 1160px)/2)) 34px}
+.brand{display:flex;align-items:center;gap:12px;margin-bottom:28px}
+.logo{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:var(--gold);color:var(--navy);font-weight:900;font-size:18px}
+.brand small{display:block;color:#c7d7e8;font-size:12px;letter-spacing:.12em}
+.brand strong{letter-spacing:.1em}
+.eyebrow{font-size:11px;font-weight:800;letter-spacing:.16em;color:#f2c76d;text-transform:uppercase}
+h1{font-size:clamp(28px,4vw,42px);line-height:1.12;margin:10px 0}
+header p{max-width:700px;color:#d4dfeb;margin:12px 0 0}
+main{max-width:1160px;margin:0 auto;padding:28px 22px 50px}
+.toolbar{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:18px}
+.toolbar input{width:min(360px,100%);padding:11px 14px;border:1px solid #d6dee8;border-radius:10px;background:#fff;font:inherit}
+.count{font-size:12px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 4px 14px #142b490b;transition:.18s}
+.card:hover{transform:translateY(-3px);box-shadow:0 12px 28px #142b4917}
+.cardtop{padding:18px 18px 14px;background:#f9fbfd;border-bottom:1px solid var(--line)}
+.toprow{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.badge{font-size:10px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;border-radius:99px;padding:5px 9px;background:#e7f0fa;color:#245e94}
+.badge.latest{background:#e4f5ed;color:#16724e}
+.version{font-size:11px;color:var(--muted)}
+.icon{width:42px;height:42px;display:grid;place-items:center;border-radius:12px;background:#eaf1f8;color:var(--blue);font-size:21px;margin:15px 0 9px}
+h2{font-size:19px;line-height:1.25;margin:0 0 7px}
+.subtitle{font-size:12px;color:var(--muted)}
+.cardbody{padding:16px 18px 18px;display:flex;flex-direction:column;flex:1}
+.cardbody p{font-size:13px;color:#526276;margin:0 0 13px}
+ul{padding-left:18px;margin:0 0 18px;color:#34465a;font-size:12px}
+li{margin:5px 0}
+.actions{margin-top:auto;display:flex;gap:8px;flex-wrap:wrap}
+a.btn{display:inline-flex;justify-content:center;align-items:center;text-decoration:none;border-radius:9px;padding:10px 13px;font-size:12px;font-weight:750}
+.primary{background:var(--blue);color:#fff}
+.secondary{background:#edf2f7;color:#25435f}
+.section{margin-top:30px}
+.section h3{font-size:17px;margin:0 0 12px}
+.tablewrap{overflow:auto;background:#fff;border:1px solid var(--line);border-radius:12px}
+table{width:100%;border-collapse:collapse;min-width:650px}
+th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);font-size:12px}
+th{background:#f8fafc;color:#647386;text-transform:uppercase;letter-spacing:.05em;font-size:10px}
+tr:last-child td{border-bottom:0}
+.note{margin-top:18px;padding:13px 15px;background:#fff8e8;border:1px solid #f1dfb6;border-radius:10px;color:#735416;font-size:12px}
+footer{max-width:1160px;margin:auto;padding:0 22px 28px;color:#8491a0;font-size:11px}
+@media(max-width:900px){.grid{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){header{padding:24px 18px 28px}main{padding:20px 14px 36px}.grid{grid-template-columns:1fr}.toolbar input{width:100%}}
+</style>
 </head>
 <body>
+<header>
+  <div class="brand"><div class="logo">BTL</div><div><strong>BTL MARKETPLACE</strong><small>REFERENCE LIBRARY · INDIA</small></div></div>
+  <div class="eyebrow">Prototype collection</div>
+  <h1>Reference Index</h1>
+  <p>A central starting point for the BTL Marketplace sample experiences. Open each prototype to review its interface, workflows and functional scope.</p>
+</header>
+<main>
+  <div class="toolbar">
+    <input id="search" type="search" placeholder="Search prototypes or features…" aria-label="Search prototypes">
+    <span class="count" id="count">3 reference pages</span>
+  </div>
 
-  <header>
-    <h1>Welcome to Eventz Website</h1>
-    <nav>
-      <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
+  <section class="grid" id="cards">
+    <article class="card" data-search="sales page marketplace public sales landing page marketing overview">
+      <div class="cardtop">
+        <div class="toprow"><span class="badge">Sales experience</span><span class="version">Sample 01</span></div>
+        <div class="icon">↗</div>
+        <h2>BTL Marketplace · Sales Page</h2>
+        <div class="subtitle">Marketplace introduction and sales-facing page</div>
+      </div>
+      <div class="cardbody">
+        <p>A standalone sales-page reference for presenting the BTL Marketplace proposition and its value to prospective stakeholders.</p>
+        <ul>
+          <li>Marketplace-focused presentation</li>
+          <li>Standalone bundled HTML page</li>
+          <li>Best used as the public-facing / overview reference</li>
+        </ul>
+        <div class="actions">
+          <a class="btn primary" href="https://xyz.com/samplehtml/BTL%20Marketplace%20%C2%B7%20Sales%20page%20-%20Sales%20page.html" target="_blank" rel="noopener">Open sales page ↗</a>
+          <a class="btn secondary" href="https://xyz.com/samplehtml/BTL%20Marketplace%20%C2%B7%20Sales%20page%20-%20Sales%20page.html" download>Download</a>
+        </div>
+      </div>
+    </article>
 
-  <main>
-    <section>
-      <h2>Main Content</h2>
-      <p>This is a sample paragraph inside the main content area.</p>
-    </section>
-  </main>
+    <article class="card" data-search="command centre version 1 dashboard requirements quotations approvals activities users vendors spend analytics reports">
+      <div class="cardtop">
+        <div class="toprow"><span class="badge">Operations workspace</span><span class="version">Sample 02 · Base</span></div>
+        <div class="icon">▦</div>
+        <h2>BTL Command Centre</h2>
+        <div class="subtitle">Core operational workflow prototype</div>
+      </div>
+      <div class="cardbody">
+        <p>A role-oriented command centre for managing BTL requirements, vendor quotations, approvals and activity tracking.</p>
+        <ul>
+          <li>Overview dashboard and requirement register</li>
+          <li>Quotations, approvals and activity execution</li>
+          <li>User database, vendors, spend analytics and reports</li>
+        </ul>
+        <div class="actions">
+          <a class="btn primary" href="https://xyz.com/samplehtml/btl_command_centre.html" target="_blank" rel="noopener">Open command centre ↗</a>
+          <a class="btn secondary" href="https://xyz.com/samplehtml/btl_command_centre.html" download>Download</a>
+        </div>
+      </div>
+    </article>
 
-  <footer>
-    <p>&copy; 2026 My Website. All rights reserved.</p>
-  </footer>
+    <article class="card" data-search="command centre v7 enhanced advanced lifecycle invoices settlement event feedback insights proof execution check in post event report follow up roi benchmarks vendor payments fraud checks">
+      <div class="cardtop">
+        <div class="toprow"><span class="badge latest">Expanded prototype</span><span class="version">Sample 03 · v7</span></div>
+        <div class="icon">◈</div>
+        <h2>BTL Command Centre · v7</h2>
+        <div class="subtitle">Extended event lifecycle and controls</div>
+      </div>
+      <div class="cardbody">
+        <p>An expanded version of the command centre, extending the core workflow into event execution, settlement and post-event governance.</p>
+        <ul>
+          <li>Expanded stakeholder roles and lifecycle stages</li>
+          <li>Invoices, settlement and vendor payments</li>
+          <li>Feedback, proof of execution, check-in and post-event reporting</li>
+          <li>Follow-up tracking, ROI benchmarks and fraud checks</li>
+        </ul>
+        <div class="actions">
+          <a class="btn primary" href="https://xyz.com/samplehtml/btl_command_centrev7.html" target="_blank" rel="noopener">Open v7 prototype ↗</a>
+          <a class="btn secondary" href="https://xyz.com/samplehtml/btl_command_centrev7.html" download>Download</a>
+        </div>
+      </div>
+    </article>
+  </section>
 
-  <!-- Link to an external JavaScript file (optional) -->
-  <script src="script.js"></script>
+  <section class="section">
+    <h3>At-a-glance comparison</h3>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>Reference</th><th>Primary purpose</th><th>Scope</th><th>Suggested use</th></tr></thead>
+        <tbody>
+          <tr><td><b>Sales Page</b></td><td>Marketplace presentation</td><td>Sales / overview experience</td><td>Review positioning and front-door experience</td></tr>
+          <tr><td><b>Command Centre</b></td><td>Operational management</td><td>Core BTL workflow modules</td><td>Review the baseline operational journey</td></tr>
+          <tr><td><b>Command Centre v7</b></td><td>End-to-end lifecycle management</td><td>Core workflow plus event, finance and governance extensions</td><td>Review the expanded functional direction</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="note"><b>Prototype note:</b> These are sample HTML references. Interactive behaviour and demo data are defined within each source page; the index is a navigation page and does not modify those prototypes.</div>
+  </section>
+</main>
+<footer>BTL Marketplace · Reference Index · Prototype links point to https://xyz.com/samplehtml/.</footer>
+<script>
+const search=document.getElementById('search');
+const cards=[...document.querySelectorAll('.card')];
+function filter(){
+  const q=search.value.trim().toLowerCase();let visible=0;
+  cards.forEach(card=>{const show=(card.innerText+' '+card.dataset.search).toLowerCase().includes(q);card.style.display=show?'flex':'none';if(show)visible++;});
+  document.getElementById('count').textContent=visible+' reference page'+(visible===1?'':'s');
+}
+search.addEventListener('input',filter);
+</script>
 </body>
 </html>
